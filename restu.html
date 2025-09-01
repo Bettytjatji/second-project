@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Mamzo's Kitchen</title>
+    <link rel="icon" href="images/0.png" type="image/png">
+    <link rel="stylesheet" href="restu.css">
+    <script src="restu.js" defer></script>
+</head>
+<body>
+    <!--header setion-->
+    <header>
+<nav class="navbar">
+    <div class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+<div class="nav-logo">
+    <img src="images/00.png"alt="logo"class="logo">
+   <span class="now"><em>De Mamzo's Kitchen</em></span>
+</div>
+<ul class="nav-menu">
+<li> <a href="#home" class="nav-link">Home</a></li>
+    <li><a href="#about" class="nav-link">About Us</a></li>
+   <li><a href="#menu" class="nav-link">khathalogi</a></li>
+    <li> <a href="#contact" class="nav-link">Contact Us</a></li>
+</ul>
+</nav>
+    </header>
+<!--end of header section-->
+
+
+    <!--main section -->
+
+    <!--home section-->
+    <main>
+        <section class="one">
+        <div class="first">
+        <div class="image-container">
+          <img id="img1" src="images/4.png" alt="Dish 1" class="switch-photo">
+          <img id="img2" src="images/13.png" alt="Dish 2" class="switch-photo">
+           <img id="img3" src="images/24.png" alt="Dish 3" class="switch-photo">
+        </div>
+    </div>
+      <div id="home" class="nani">
+        <h1 class="nana">Ama feje-feje...</h1>
+        <p class="zama">Our unique love language😋</p>
+      </div>
+      <div class="ongethiwanga">
+        <h2>Welcome to the <i><b>Kasi's</b> classic elevated love language</i><br>
+    enjoy our best <em>wild taste</em> & <em>rare feeling</em><br>
+     at the most <b><i>affordable prices!.</i></b> 
+        </h2>
+      </div>
+        </section>
+<!-- end of home section -->
+
+        <!--menu section(khatalogi) and oder now-->
+<section class="menu-wrapper">
+  <h2 class="menu-title">Our Khathalogi</h2>
+
+  <!-- Categories -->
+  <div id="menu" class="menu-categories">
+    <div class="menu-category" onclick="showMenu('pizza')">
+      <img src="images/2.png" alt="Pizza">
+      <h3>Pizza</h3>
+    </div>
+
+    <div class="menu-category" onclick="showMenu('burger')">
+      <img src="images/13.png" alt="Burger">
+      <h3>Burger</h3>
+    </div>
+
+    <div class="menu-category" onclick="showMenu('kota')">
+      <img src="images/24.png" alt="Kota">
+      <h3>Kota</h3>
+    </div>
+  </div>
+
+  <!-- Pizza Menu -->
+  <div id="pizza" class="menu-items hidden">
+    <h3>Pizza Menu</h3>
+    <div class="menu-grid">
+      <div class="menu-item"><img src="images/34.png" alt="Margherita"><h4>Large Margherita</h4><p>Classic cheese</p><span>R95.99</span></div>
+      <div class="menu-item"><img src="images/5.png" alt="BBQ Chicken"><h4>BBQ Chicken</h4><p>Chicken, BBQ sauce & cheese</p><span>R62</span></div>
+      <div class="menu-item"><img src="images/1.png" alt="Sweet-chilly Chicken"><h4>Sweet-chilly Chicken</h4><p>Chicken, sweet-chilly sauce & cheese</p><span>R35</span></div>
+      <div class="menu-item"><img src="images/2.png" alt="Cheese"><h4>Cheese</h4><p>Cheese</p><span>R25.23</span></div>
+      <div class="menu-item"><img src="images/4.png" alt="Vegan Crunch"><h4>Vegan Crunch</h4><p>Baby spinach & feta cheese</p><span>R61.25</span></div>
+      <div class="menu-item"><img src="images/6.png" alt="BBQ Chicken"><h4>BBQ Chicken</h4><p>Chicken, BBQ sauce & cheese</p><span>R65</span></div>
+      <div class="menu-item"><img src="images/7.png" alt="Peri-Peri Beef"><h4>Peri-Peri Beef</h4><p>Beef, peri-peri sauce & cheese</p><span>R65</span></div>
+      <div class="menu-item"><img src="images/8.png" alt="Creamy Chicken"><h4>Creamy Chicken</h4><p>Creamy chicken with juicy blended flavours</p><span>R65</span></div>
+      <div class="menu-item"><img src="images/10.png" alt="Bacon Chutney"><h4>Bacon Chutney</h4><p>Bacon, chutney sauce & cheese</p><span>R65</span></div>
+    </div>
+  </div>
+
+  <!-- Burger Menu -->
+  <div id="burger" class="menu-items hidden">
+    <h3>Burger Menu</h3>
+    <div class="menu-grid">
+      <div class="menu-item"><img src="images/19.png" alt="Reindeer Burger"><h4>Reindeer Burger</h4><p>Juicy reindeer burger</p><span>R45</span></div>
+      <div class="menu-item"><img src="images/15.png" alt="Islak Burger"><h4>Islak Burger</h4><p>Grilled Islak burger melts in your mouth with double cheese</p><span>R38</span></div>
+      <div class="menu-item"><img src="images/22.png" alt="Sizzlin Stampede"><h4>Sizzlin Stampede Burger</h4><p>Smoky BBQ with grilled onions</p><span>R65</span></div>
+      <div class="menu-item"><img src="images/23.png" alt="Midnight Melt"><h4>Midnight Melt</h4><p>Midnight Melt burger with double crunch buns</p><span>R73</span></div>
+      <div class="menu-item"><img src="images/20.png" alt="Bristo Burger"><h4>Bristo Burger</h4><p>Double patty Bristo burger</p><span>R38.45</span></div>
+      <div class="menu-item"><img src="images/14.png" alt="Truffle Burger"><h4>Truffle Burger</h4><p>Swiss cheese & sautéed mushroom sauce all three burgers</p><span>R118</span></div>
+      <div class="menu-item"><img src="images/13.png" alt="Rabel Rancher"><h4>Rabel Rancher Burger</h4><p>Spicy ranch sauce, crispy onions & pepper</p><span>R32.87</span></div>
+      <div class="menu-item"><img src="images/21.png" alt="Sunburnt Pine"><h4>Sunburnt Pine</h4><p>Tropical vibes with pineapple glaze</p><span>R58</span></div>
+      <div class="menu-item"><img src="images/12.png" alt="Raugh Burger"><h4>Raugh Burger</h4><p>Grilled wild hamburger hits the 80's</p><span>R28</span></div>
+      <div class="menu-item"><img src="images/11.png" alt="Crunch Commander"><h4>Crunch Commander Burger</h4><p>Bold burger with vegan patty</p><span>R30</span></div>
+    </div>
+  </div>
+
+  <!-- Kota Menu -->
+  <div id="kota" class="menu-items hidden">
+    <h3>Kota Menu</h3>
+    <div class="menu-grid">
+      <div class="menu-item"><img src="images/30.png" alt="Full Tank Kota"><h4>Full Tank Kota</h4><p>Packed with fries, polony & russian</p><span>R55</span></div>
+      <div class="menu-item"><img src="images/27.png" alt="Full House Kota Tank"><h4>Full House Kota Tank</h4><p>Fries, double patties, double cheese, egg & sauce</p><span>R55</span></div>
+      <div class="menu-item"><img src="images/28.png" alt="Full House Kota Deluxe"><h4>Full House Kota Deluxe</h4><p>Fries, steak, cheese, egg + chicken wings on the side</p><span>R95.70</span></div>
+      <div class="menu-item"><img src="images/32.png" alt="Kota Royale"><h4>Full House Kota Royale</h4><p>Patty, bacon & creamy sauce</p><span>R55</span></div>
+      <div class="menu-item"><img src="images/29.png" alt="Kota Royale Deluxe"><h4>Kota Royale Deluxe</h4><p>Steak, bacon, fries, meat, cheese, egg & more</p><span>R75</span></div>
+      <div class="menu-item"><img src="images/24.png" alt="Chakalaka Smash"><h4>Chakalaka Smash</h4><p>Fiery chakalaka with crispy chips</p><span>R54</span></div>
+      <div class="menu-item"><img src="images/31.png" alt="Zamalek Zinger"><h4>Zamalek Zinger</h4><p>Inspired by the boldness of a strong brew</p><span>R54</span></div>
+      <div class="menu-item"><img src="images/25.png" alt="Spicy Skrr Skrr"><h4>Spicy Skrr Skrr</h4><p>Fast, flashy, dripping with sauce & spices</p><span>R40</span></div>
+      <div class="menu-item"><img src="images/26.png" alt="The Skrr Skrr"><h4>The Skrr Skrr</h4><p>Regular, flashy & dripping with sauce</p><span>R33</span></div>
+      <div class="menu-item"><img src="images/33.png" alt="Spicy Majita"><h4>Spicy Majita</h4><p>Midnight cravings twist with overseas vibes</p><span>R95</span></div>
+    </div>
+  </div>
+</section>
+        <!--end of menu section-->
+
+        <!--Oder Now Section-->
+        <section id="oder">
+        <div class="order-box">
+  <h2>Place Your Order</h2>
+
+  <!-- Step 1: Ask order -->
+  <div id="step1">
+    <label>What would you like to order?</label><br>
+    <input type="text" id="orderInput" placeholder="Enter item...">
+    <button onclick="addOrder()">Add</button>
+  </div>
+
+  <!-- Step 2: Add more -->
+  <div id="step2" class="hidden">
+    <p>Would you like to add something else?</p>
+    <button onclick="continueOrder()">Yes</button>
+    <button onclick="proceedPickup()">No</button>
+  </div>
+
+  <!-- Step 3: Pickup or delivery -->
+  <div id="step3" class="hidden">
+    <p>Would you like:</p>
+    <button onclick="chooseOption('Delivery')">Delivery</button>
+    <button onclick="chooseOption('In-store Pickup')">In-store Pickup</button>
+  </div>
+
+<!-- Step Address - Only for delivery -->
+<div id="stepAddress" class="hidden">
+  <label for="userAddress">Enter your address:</label>
+  <input type="text" id="userAddress" placeholder="123 Main Street">
+  <button onclick="proceedFinalize()">Continue</button>
+</div>
+
+  <!-- Step 4: Ask for name -->
+  <div id="step4" class="hidden">
+    <label>Enter your name.:</label><br>
+    <input type="text" id="userName" placeholder="Your name...">
+    <button onclick="finalizeOrder()">Confirm Order</button>
+  </div>
+
+
+<!-- Step 5-Summary-->
+<div id="step5" class="hidden">
+  <h3>Order Summary</h3>
+  <ul id="orderList"></ul>
+  <p>Pickup Option: <span id="pickupOption"></span></p>
+  <p id="addressSummaryRow">Address: <span id="addressSummary"></span></p>
+  <p id="thankYouMessage"></p>
+  <button onclick="resetOrder()">New Order</button>
+</div>
+</div>
+</section>
+
+        <!--End of Order Now Section-->
+
+        <!--About us, query and contuct us section-->
+
+        <section class="tird">
+ <h3 id="about" class="makaziwe"><b>De Mamzo's kitchen</b> offers a range of fast food found in resturants
+     <br>Yes bet with a crumpled range of kasi life, bringing together flavours and joy in your mouth.<br>For every crunch 
+    tells a story of love and laugter in a blend of surbaburn and a kasi zone <i>mhm</i> all in one <b>flash</b>✨.
+         </h3>
+            <h4 id="contact" class="makaziwe">
+    For any queries or orders please contact us on the button:
+    <a href="https://wa.me/2797346207?text=Hello!%20I%20would%20like%20to%20place%20an%20order." class="contact-btn" role="button">
+    <img src="images/17.png" alt="icon"class="icon">
+    <span class="text">Contact Us</span>
+</a>
+</h4>
+<form class="query-form" action="#" method="post"> 
+  <h4 class="qonda">Have a question or feedback?</h4>
+
+  <label for="name" class="qonda">Your Name:</label>
+  <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+  <label for="email" class="qonda">Your Email:</label>
+  <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+  <label for="message" class="qonda">Or leave us a message</label>
+  <textarea id="message" name="message" rows="4" placeholder="Your message here..."></textarea>
+
+  <button type="submit" class="submit-btn">Submit</button>
+</form>
+
+
+        </section>
+
+    </main>
+    <!--end of main section-->
+
+        <!--footer section-->
+        <section class="footer-section">
+        <footer>
+            <P class="foot">Don't forget to follow us on<img src="images/18.png"alt="icon" class="icon"></P>
+            <p class="foot">© 2024 De Mamzo's Kitchen. All rights reserved.</p>
+            <p class="foot">Designed by Betty</p>
+
+        </footer>
+    </section>
+
+</body>
+</html>
